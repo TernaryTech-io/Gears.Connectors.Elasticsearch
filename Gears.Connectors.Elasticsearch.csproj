@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!--
+    The Elasticsearch connector, shipped with Gears (Search-Plan SR6): an Elasticsearch cluster as
+    the environment's search engine, with its credential (an address or an Elastic Cloud id; an API
+    key, or a user and password) and its Test. Its engine is the shared REST client in Core with
+    Elasticsearch's dialect.
+  -->
+  <PropertyGroup>
+    <RootNamespace>Gears.Connectors.Elasticsearch</RootNamespace>
+    <Description>The Gears Elasticsearch connector: an Elasticsearch cluster as an environment's search engine.</Description>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\Core\Gears.Core.csproj" />
+  </ItemGroup>
+
+</Project>
