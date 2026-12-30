@@ -3,7 +3,7 @@
     <ManagePackageVersionsCentrally>true</ManagePackageVersionsCentrally>
     <!-- The Gears.Core package local builds use. The pipelines use the latest one (eng/publish.sh). -->
     <GearsCoreVersion>0.2.4</GearsCoreVersion>
-    <GearsTestingVersion>0.3.3</GearsTestingVersion>
+    <GearsTestingVersion>0.3.4</GearsTestingVersion>
   </PropertyGroup>
   <ItemGroup>
     <PackageVersion Include="Gears.Core" Version="$(GearsCoreVersion)" />
